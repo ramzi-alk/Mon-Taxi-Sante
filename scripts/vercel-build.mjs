@@ -118,14 +118,30 @@ await writeFile(
 );
 
 // Build Output API v3 routing.
+// Les domaines secondaires (.com, alias vercel.app) pointent sur le même
+// projet : sans redirection ils servent des copies des pages dont la canonical
+// vise www.docteurtaxi.fr, ce que la Search Console remonte en "Autre page
+// avec balise canonique correcte". On les redirige donc en 301 vers le domaine
+// canonique (le chemin est conservé). Les URLs de preview Vercel
+// (mon-taxi-sante-<hash>-….vercel.app) ne sont volontairement pas concernées.
 // filesystem handler serves /_build/... from static/_build/ and /assets/... from static/assets/
 // Everything else falls through to the SSR function.
+const CANONICAL_ORIGIN = "https://www.docteurtaxi.fr";
+const REDIRECTED_HOSTS = "^(?:www\\.docteurtaxi\\.com|docteurtaxi\\.com|mon-taxi-sante\\.vercel\\.app)$";
+
 await writeFile(
   join(out, "config.json"),
   JSON.stringify(
     {
       version: 3,
       routes: [
+        {
+          src: "/(.*)",
+          has: [{ type: "host", value: REDIRECTED_HOSTS }],
+          headers: { Location: `${CANONICAL_ORIGIN}/$1` },
+          status: 301,
+          continue: false,
+        },
         { handle: "filesystem" },
         { src: "/(.*)", dest: "/ssr" },
       ],
