@@ -5337,7 +5337,7 @@
     "lat": 44.2871,
     "lon": 2.631,
     "surfaceHectares": 5079.44,
-    "epciNom": "CC du Pays de Salars"
+    "epciNom": "CC du Lévézou"
   },
   {
     "codeInsee": "12063",
@@ -9792,7 +9792,7 @@
     "lat": 44.879,
     "lon": 2.4631,
     "surfaceHectares": 4770.24,
-    "epciNom": "CA du Bassin d'Aurillac"
+    "epciNom": "CA Aurillac Agglomération"
   },
   {
     "codeInsee": "15014",
@@ -9807,7 +9807,7 @@
     "lat": 44.9281,
     "lon": 2.4416,
     "surfaceHectares": 2923.77,
-    "epciNom": "CA du Bassin d'Aurillac"
+    "epciNom": "CA Aurillac Agglomération"
   },
   {
     "codeInsee": "15083",
@@ -9822,7 +9822,7 @@
     "lat": 44.997,
     "lon": 2.4189,
     "surfaceHectares": 1862.86,
-    "epciNom": "CA du Bassin d'Aurillac"
+    "epciNom": "CA Aurillac Agglomération"
   },
   {
     "codeInsee": "15120",
@@ -9867,7 +9867,7 @@
     "lat": 44.952,
     "lon": 2.4203,
     "surfaceHectares": 1173.01,
-    "epciNom": "CA du Bassin d'Aurillac"
+    "epciNom": "CA Aurillac Agglomération"
   },
   {
     "codeInsee": "15162",
@@ -9912,7 +9912,7 @@
     "lat": 44.9125,
     "lon": 2.3575,
     "surfaceHectares": 3836.41,
-    "epciNom": "CA du Bassin d'Aurillac"
+    "epciNom": "CA Aurillac Agglomération"
   },
   {
     "codeInsee": "16015",
@@ -27462,7 +27462,7 @@
     "lat": 43.5524,
     "lon": 1.2048,
     "surfaceHectares": 2026.47,
-    "epciNom": "CC Le Grand Ouest Toulousain"
+    "epciNom": "CA Le Grand Ouest Toulousain agglomération"
   },
   {
     "codeInsee": "31202",
@@ -27582,7 +27582,7 @@
     "lat": 43.5768,
     "lon": 1.2655,
     "surfaceHectares": 576.63,
-    "epciNom": "CC Le Grand Ouest Toulousain"
+    "epciNom": "CA Le Grand Ouest Toulousain agglomération"
   },
   {
     "codeInsee": "31248",
@@ -27762,7 +27762,7 @@
     "lat": 43.5928,
     "lon": 1.2353,
     "surfaceHectares": 2461.79,
-    "epciNom": "CC Le Grand Ouest Toulousain"
+    "epciNom": "CA Le Grand Ouest Toulousain agglomération"
   },
   {
     "codeInsee": "31293",
@@ -27792,7 +27792,7 @@
     "lat": 43.6646,
     "lon": 1.2036,
     "surfaceHectares": 1225.12,
-    "epciNom": "CC Le Grand Ouest Toulousain"
+    "epciNom": "CA Le Grand Ouest Toulousain agglomération"
   },
   {
     "codeInsee": "31299",
@@ -28107,7 +28107,7 @@
     "lat": 43.5626,
     "lon": 1.2833,
     "surfaceHectares": 2678.6,
-    "epciNom": "CC Le Grand Ouest Toulousain"
+    "epciNom": "CA Le Grand Ouest Toulousain agglomération"
   },
   {
     "codeInsee": "31429",
@@ -49317,7 +49317,7 @@
     "lat": 49.5269,
     "lon": 5.7084,
     "surfaceHectares": 1616.01,
-    "epciNom": "CA Grand Longwy Agglomération"
+    "epciNom": "CA Agglomération du Grand Longwy"
   },
   {
     "codeInsee": "54150",
@@ -49497,7 +49497,7 @@
     "lat": 49.5351,
     "lon": 5.6852,
     "surfaceHectares": 414.54,
-    "epciNom": "CA Grand Longwy Agglomération"
+    "epciNom": "CA Agglomération du Grand Longwy"
   },
   {
     "codeInsee": "54254",
@@ -49512,7 +49512,7 @@
     "lat": 49.4984,
     "lon": 5.8102,
     "surfaceHectares": 747.58,
-    "epciNom": "CA Grand Longwy Agglomération"
+    "epciNom": "CA Agglomération du Grand Longwy"
   },
   {
     "codeInsee": "54257",
@@ -49542,7 +49542,7 @@
     "lat": 49.5187,
     "lon": 5.793,
     "surfaceHectares": 356.53,
-    "epciNom": "CA Grand Longwy Agglomération"
+    "epciNom": "CA Agglomération du Grand Longwy"
   },
   {
     "codeInsee": "54263",
@@ -49587,7 +49587,7 @@
     "lat": 49.4984,
     "lon": 5.855,
     "surfaceHectares": 1529.37,
-    "epciNom": "CA Grand Longwy Agglomération"
+    "epciNom": "CA Agglomération du Grand Longwy"
   },
   {
     "codeInsee": "54273",
@@ -49692,7 +49692,7 @@
     "lat": 49.5019,
     "lon": 5.7302,
     "surfaceHectares": 598.38,
-    "epciNom": "CA Grand Longwy Agglomération"
+    "epciNom": "CA Agglomération du Grand Longwy"
   },
   {
     "codeInsee": "54318",
@@ -49722,7 +49722,7 @@
     "lat": 49.5347,
     "lon": 5.8002,
     "surfaceHectares": 315.21,
-    "epciNom": "CA Grand Longwy Agglomération"
+    "epciNom": "CA Agglomération du Grand Longwy"
   },
   {
     "codeInsee": "54322",
@@ -49752,7 +49752,7 @@
     "lat": 49.5217,
     "lon": 5.7672,
     "surfaceHectares": 544.93,
-    "epciNom": "CA Grand Longwy Agglomération"
+    "epciNom": "CA Agglomération du Grand Longwy"
   },
   {
     "codeInsee": "54328",
@@ -49827,7 +49827,7 @@
     "lat": 49.5025,
     "lon": 5.7877,
     "surfaceHectares": 487.94,
-    "epciNom": "CA Grand Longwy Agglomération"
+    "epciNom": "CA Agglomération du Grand Longwy"
   },
   {
     "codeInsee": "54382",
@@ -49842,7 +49842,7 @@
     "lat": 49.5469,
     "lon": 5.7872,
     "surfaceHectares": 877.08,
-    "epciNom": "CA Grand Longwy Agglomération"
+    "epciNom": "CA Agglomération du Grand Longwy"
   },
   {
     "codeInsee": "54395",
@@ -49962,7 +49962,7 @@
     "lat": 49.5007,
     "lon": 5.7565,
     "surfaceHectares": 373.7,
-    "epciNom": "CA Grand Longwy Agglomération"
+    "epciNom": "CA Agglomération du Grand Longwy"
   },
   {
     "codeInsee": "54459",
@@ -50037,7 +50037,7 @@
     "lat": 49.5285,
     "lon": 5.8252,
     "surfaceHectares": 402.4,
-    "epciNom": "CA Grand Longwy Agglomération"
+    "epciNom": "CA Agglomération du Grand Longwy"
   },
   {
     "codeInsee": "54495",
@@ -52092,7 +52092,7 @@
     "lat": 49.3653,
     "lon": 6.0493,
     "surfaceHectares": 693.79,
-    "epciNom": "CA du Val de Fensch"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57013",
@@ -52212,7 +52212,7 @@
     "lat": 49.3748,
     "lon": 6.2382,
     "surfaceHectares": 1005.07,
-    "epciNom": "CA Portes de France-Thionville"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57058",
@@ -52527,7 +52527,7 @@
     "lat": 49.2978,
     "lon": 6.1059,
     "surfaceHectares": 1277.32,
-    "epciNom": "CA du Val de Fensch"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57207",
@@ -52572,7 +52572,7 @@
     "lat": 49.3284,
     "lon": 6.1233,
     "surfaceHectares": 1315.94,
-    "epciNom": "CA du Val de Fensch"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57224",
@@ -52602,7 +52602,7 @@
     "lat": 49.3583,
     "lon": 5.996,
     "surfaceHectares": 1698.79,
-    "epciNom": "CA Portes de France-Thionville"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57227",
@@ -52737,7 +52737,7 @@
     "lat": 49.334,
     "lon": 6.0641,
     "surfaceHectares": 1217.53,
-    "epciNom": "CA du Val de Fensch"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57323",
@@ -52782,7 +52782,7 @@
     "lat": 49.3373,
     "lon": 6.0319,
     "surfaceHectares": 242.57,
-    "epciNom": "CA du Val de Fensch"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57370",
@@ -52902,7 +52902,7 @@
     "lat": 49.3793,
     "lon": 6.1726,
     "surfaceHectares": 1038.62,
-    "epciNom": "CA Portes de France-Thionville"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57443",
@@ -53082,7 +53082,7 @@
     "lat": 49.3149,
     "lon": 6.0139,
     "surfaceHectares": 1678.4,
-    "epciNom": "CA du Val de Fensch"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57508",
@@ -53097,7 +53097,7 @@
     "lat": 49.3453,
     "lon": 6.0498,
     "surfaceHectares": 283.06,
-    "epciNom": "CA du Val de Fensch"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57521",
@@ -53442,7 +53442,7 @@
     "lat": 49.3244,
     "lon": 6.0906,
     "surfaceHectares": 373.74,
-    "epciNom": "CA du Val de Fensch"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57659",
@@ -53502,7 +53502,7 @@
     "lat": 49.3454,
     "lon": 6.1334,
     "surfaceHectares": 382.81,
-    "epciNom": "CA Portes de France-Thionville"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57669",
@@ -53532,7 +53532,7 @@
     "lat": 49.3718,
     "lon": 6.1443,
     "surfaceHectares": 4979.4,
-    "epciNom": "CA Portes de France-Thionville"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57678",
@@ -53547,7 +53547,7 @@
     "lat": 49.4108,
     "lon": 5.9836,
     "surfaceHectares": 936.25,
-    "epciNom": "CA Portes de France-Thionville"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57683",
@@ -53562,7 +53562,7 @@
     "lat": 49.3069,
     "lon": 6.1489,
     "surfaceHectares": 549.18,
-    "epciNom": "CA du Val de Fensch"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "57690",
@@ -53682,7 +53682,7 @@
     "lat": 49.357,
     "lon": 6.2,
     "surfaceHectares": 1395.58,
-    "epciNom": "CA Portes de France-Thionville"
+    "epciNom": "CA Thionville Fensch Agglomération"
   },
   {
     "codeInsee": "58079",
@@ -66582,7 +66582,7 @@
     "lat": 48.1742,
     "lon": 0.671,
     "surfaceHectares": 2975.01,
-    "epciNom": "CC du Pays de l'Huisne Sarthoise"
+    "epciNom": "CC du Perche Emeraude"
   },
   {
     "codeInsee": "72090",
@@ -66702,7 +66702,7 @@
     "lat": 48.1847,
     "lon": 0.6366,
     "surfaceHectares": 1558.11,
-    "epciNom": "CC du Pays de l'Huisne Sarthoise"
+    "epciNom": "CC du Perche Emeraude"
   },
   {
     "codeInsee": "72154",
@@ -77187,7 +77187,7 @@
     "lat": 43.7299,
     "lon": 5.386,
     "surfaceHectares": 2579.09,
-    "epciNom": "CC Territoriale Sud-Luberon"
+    "epciNom": "CC Sud Luberon"
   },
   {
     "codeInsee": "84027",
@@ -77412,7 +77412,7 @@
     "lat": 43.7128,
     "lon": 5.5682,
     "surfaceHectares": 4128.81,
-    "epciNom": "CC Territoriale Sud-Luberon"
+    "epciNom": "CC Sud Luberon"
   },
   {
     "codeInsee": "84064",
@@ -77862,7 +77862,7 @@
     "lat": 43.7066,
     "lon": 5.4266,
     "surfaceHectares": 1810.15,
-    "epciNom": "CC Territoriale Sud-Luberon"
+    "epciNom": "CC Sud Luberon"
   },
   {
     "codeInsee": "85003",
